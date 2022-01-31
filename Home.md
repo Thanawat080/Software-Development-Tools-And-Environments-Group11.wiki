@@ -22,11 +22,13 @@
    | 3  |edit fail|ใส่ tag เป็น space bar|" "|aleart message: เตือนว่าให้ใส่ tag|
 * ### Technical
   ### Frontend
-  ![ui flow](https://www.img.in.th/images/4da535ff74ac098341e09c541d4932aa.png)
+  ![ui flow1](https://www.img.in.th/images/d0b1cecdf292f803ce6742a591d936e5.png)
+
   ### พัฒนาโดยใช้ vue
    ### Home.js (หน้า Home)
-       หน้า home ในflowของ create post ส่วนประกอบหลักๆจะมีhearderที่มีlogoของเว็ป body ที่มีหัวข้อของโพสที่userแต่ละคนโพสไว้
-       right-menu มีปุ่มเพื่อกดไปยังหน้า createpost
-   ### CreatePost.js (หน้าสร้างโพส)
-       หน้าสร้างโพสส่วนที่ต้องทำคือ body ที่มี textinput ให้ใส่หัวข้อโพส textfield ให้ใส่รายละเอียด button 3ปุ่ม ได้แก่
-       1.ปุ่มสำหรับเพิ่มรูปภาพประกอบ 2.ปุ่มสำหรับกดยืนยันการสร้าโพส 3.ปุ่มสำหรับยกเลิกการสร้างโพส 
+       หน้า home ในflowของ Matching post or user ในส่วนหลักๆก็จะมี right-menu ที่มีปุ่มเพื่อกดไปยังหน้า editprofile และ ในส่วนของ
+       body ที่จะโชว์ post หรือ user ที่ matching กับ tag ที่ user ตั้งไว้
+   ### Profile.js (หน้าโปรไฟล์)
+       หน้า Profile ในส่วนของ body จะมีปุ่ม Edit profile เพื่อไปเพิ่ม tag ในหน้า edit profile 
+   ### Edit Profile.js (หน้าแก้ไขโปรไฟล์)
+       หน้า Edit Profile ในส่วนของ body จะมี icon ที่สามารถ เลือก tag ในลักษณะ dropdown ได้ และจะมี text input ที่สามารถเพิ่ม tag เองได้
